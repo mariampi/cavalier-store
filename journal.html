@@ -1,8 +1,5 @@
 <!DOCTYPE html>
-<!-- To add a weekly post, copy the newest <article> block and paste it above that post.
-     Update the date (datetime and visible text), title, photo src/alt/dimensions, and story.
-     Put the first sentence in data-journal-excerpt and the rest inside <details>.
-     Save new photos in images/journal/. Keep posts newest first. -->
+<!-- Add new article cards first in #journal-posts. Include a time[datetime], h2, image dimensions and data-journal-excerpt for the homepage teaser. Link to a dedicated story page and retain existing entries. Save photos in images/journal/. -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -51,11 +48,68 @@
 
   <main class="flex-grow bg-gray-50 py-12 px-6 md:px-12 lg:px-24">
     <div class="container mx-auto">
-      <div class="max-w-2xl mx-auto">
+      <div class="max-w-5xl mx-auto">
         <h1 class="text-3xl font-semibold text-gray-900 mb-2">Candy's Journal</h1>
-        <p class="mb-8 text-gray-600">Weekly stories and photos from life with Candy.</p>
+        <p class="mb-8 text-gray-600">Little adventures, big personalities, and a peek at life with Candy, Duque and Gigi in Miami.</p>
 
-        <div id="journal-posts" class="space-y-8">
+        <div id="journal-posts" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <article class="overflow-hidden rounded-lg bg-white shadow-md flex flex-col">
+            <div class="p-6">
+              <p class="text-sm font-semibold text-indigo-700">Meet the family</p>
+              <time datetime="2026-12-24" class="text-sm font-medium text-gray-500">December 24, 2026</time>
+              <h2 class="mt-2 text-2xl font-semibold text-gray-900"><a href="journal-meet-duque.html" class="hover:text-indigo-700">Meet Duque, My Grass-Roll Instructor</a></h2>
+            </div>
+            <div class="bg-gray-100 p-3">
+              <img src="images/journal/meet-duque-reel.jpg" width="274" height="338" alt="Duque lying in the grass, from Candy’s introduction reel" class="block max-w-full w-auto h-[285px] mx-auto object-contain rounded" loading="lazy" decoding="async">
+            </div>
+            <div class="p-6 text-gray-700 leading-relaxed flex flex-col flex-grow">
+              <p data-journal-excerpt>My big brother is 14 years young and an expert in the fine art of rolling in the grass.</p>
+              <a href="journal-meet-duque.html" class="mt-5 self-start rounded-md bg-indigo-600 px-4 py-2 font-semibold text-white hover:bg-indigo-700">Read story</a>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-lg bg-white shadow-md flex flex-col">
+            <div class="p-6">
+              <p class="text-sm font-semibold text-indigo-700">Meet the family</p>
+              <time datetime="2026-12-24" class="text-sm font-medium text-gray-500">December 24, 2026</time>
+              <h2 class="mt-2 text-2xl font-semibold text-gray-900"><a href="journal-meet-gigi.html" class="hover:text-indigo-700">Meet Gigi, Our Midnight Adventure Leader</a></h2>
+            </div>
+            <div class="bg-gray-100 p-3">
+              <img src="images/journal/meet-gigi-reel.jpg" width="275" height="338" alt="Gigi the orange cat and Candy together on a sidewalk" class="block max-w-full w-auto h-[285px] mx-auto object-contain rounded" loading="lazy" decoding="async">
+            </div>
+            <div class="p-6 text-gray-700 leading-relaxed flex flex-col flex-grow">
+              <p data-journal-excerpt>At 14, my older house sister is ready for her own adventures — and her Instagram debut.</p>
+              <a href="journal-meet-gigi.html" class="mt-5 self-start rounded-md bg-indigo-600 px-4 py-2 font-semibold text-white hover:bg-indigo-700">Read story</a>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-lg bg-white shadow-md flex flex-col">
+            <div class="p-6">
+              <p class="text-sm font-semibold text-indigo-700">Miami adventures</p>
+              <time datetime="2026-12-24" class="text-sm font-medium text-gray-500">December 24, 2026</time>
+              <h2 class="mt-2 text-2xl font-semibold text-gray-900"><a href="journal-miami-morning-patrol.html" class="hover:text-indigo-700">A Cold Miami Morning on Patrol</a></h2>
+            </div>
+            <div class="bg-gray-100 p-3">
+              <img src="images/journal/miami-morning-patrol-reel.jpg" width="275" height="338" alt="Candy exploring grass during a cold Miami morning" class="block max-w-full w-auto h-[285px] mx-auto object-contain rounded" loading="lazy" decoding="async">
+            </div>
+            <div class="p-6 text-gray-700 leading-relaxed flex flex-col flex-grow">
+              <p data-journal-excerpt>Checkpoint marked. Rounds complete. When Duque is on duty, someone's got to supervise.</p>
+              <a href="journal-miami-morning-patrol.html" class="mt-5 self-start rounded-md bg-indigo-600 px-4 py-2 font-semibold text-white hover:bg-indigo-700">Read story</a>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-lg bg-white shadow-md flex flex-col">
+            <div class="p-6">
+              <p class="text-sm font-semibold text-indigo-700">Playtime</p>
+              <time datetime="2026-12-24" class="text-sm font-medium text-gray-500">December 24, 2026</time>
+              <h2 class="mt-2 text-2xl font-semibold text-gray-900"><a href="journal-fetch-is-a-team-sport.html" class="hover:text-indigo-700">Fetch Is a Team Sport</a></h2>
+            </div>
+            <div class="bg-gray-100 p-3">
+              <img src="images/journal/fetch-is-a-team-sport-reel.jpg" width="274" height="338" alt="Candy waiting in the grass for a game of fetch" class="block max-w-full w-auto h-[285px] mx-auto object-contain rounded" loading="lazy" decoding="async">
+            </div>
+            <div class="p-6 text-gray-700 leading-relaxed flex flex-col flex-grow">
+              <p data-journal-excerpt>You throw, I fetch. I drop, you fetch. Everybody wins!</p>
+              <a href="journal-fetch-is-a-team-sport.html" class="mt-5 self-start rounded-md bg-indigo-600 px-4 py-2 font-semibold text-white hover:bg-indigo-700">Read story</a>
+            </div>
+          </article>
+
           <article class="overflow-hidden rounded-lg bg-white shadow-md">
             <div class="p-6">
               <time datetime="2026-11-22" class="text-sm font-medium text-indigo-700">November 22, 2026</time>
