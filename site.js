@@ -125,3 +125,26 @@ if (typeof photoZoomDialog?.showModal === 'function') {
     );
   });
 }
+
+async function refreshHomeStories(grid) {
+  try {
+    const url=new URL('journal.html',document.baseURI), response=await fetch(url);
+    if(!response.ok)return;
+    const tpl=document.createElement('template');tpl.innerHTML=await response.text();
+    const posts=[...tpl.content.querySelectorAll('#journal-posts > article')].slice(0,6);
+    if(!posts.length)return;
+    let f=document.createDocumentFragment();
+    const el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt)x.textContent=txt;return x;};
+    for(const [i,p] of posts.entries()){
+      const photo=p.querySelector('img[src]'),title=p.querySelector('h2 a[href]'),date=p.querySelector('time[datetime]'),excerpt=p.querySelector('[data-journal-excerpt]'),cat=p.querySelector('p');
+      if(!photo||!title||!date||!excerpt||!cat)return;
+      const link=new URL(title.getAttribute('href'),url),image=new URL(photo.getAttribute('src'),url);
+      if(link.origin!==url.origin||image.origin!==url.origin)return;
+      const a=el('article',i?'story-card':'story-card story-featured'),pic=el('a','story-photo'),img=el('img'),copy=el('div','story-copy'),meta=el('p','story-kicker',cat.textContent.trim()+' · '),time=el('time','',date.textContent.trim()),h=el('h3'),label=el('a','',title.textContent.trim()),read=el('a','story-link','Read story');
+      pic.href=link.href;pic.tabIndex=-1;pic.setAttribute('aria-hidden','true');img.src=image.href;img.alt=photo.alt;img.width=Number(photo.getAttribute('width'));img.height=Number(photo.getAttribute('height'));img.decoding='async';if(i)img.loading='lazy';else img.fetchPriority='high';pic.append(img);
+      time.dateTime=date.dateTime;meta.append(time);label.href=link.href;h.append(label);read.href=link.href;copy.append(meta,h,el('p','',excerpt.textContent.trim()),read);a.append(pic,copy);f.append(a);
+    }
+    grid.replaceChildren(f);
+  }catch{}
+}
+const homeStoryGrid=document.getElementById('home-story-grid');if(homeStoryGrid)refreshHomeStories(homeStoryGrid);
