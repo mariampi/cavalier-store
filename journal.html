@@ -20,29 +20,30 @@
   <script type="text/javascript"> function runOnFormSubmit_sf3z4a82e3da5781585f04414344d17ed81aae0f8ff0fafa50fd4e6a6e0c308c0fe4(th){ /*Before submit, if you want to trigger your event, "include your code here"*/; } </script>
   <style> @media only screen and (max-width: 319px){ #zcOptinSuccessPopup{ width:100% !important; max-width:260px; top:24% !important; left:30% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } /*Nexus and iPhone 6,6s*/ @media screen and (min-width: 374px) and (max-width: 680px){ #zcOptinSuccessPopup{ width:100% !important; max-width:220px; top:5% !important; left:18% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } @media screen and (min-width:581px) and (max-width: 767px){ #zcOptinSuccessPopup{ width:100% !important; max-width:500px; top:24% !important; left:6% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } } /* Desktops and laptops ---------- */ @media only screen and (min-width : 1025px){ #zcOptinSuccessPopup{ width:100% !important; max-width:700px; top:24% !important; left:21% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } } @media only screen and (min-width:1200) and (max-width: 1500px){ #zcOptinSuccessPopup{ width:100% !important; max-width:700px; top:24% !important; left:20% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } } @media only screen and (min-width:1501px) and (max-width: 1700px){ #zcOptinSuccessPopup{ width:100% !important; max-width:700px; top:24% !important; left:25% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } } /* Large Screens */ @media only screen and (min-width : 1824px) { #zcOptinSuccessPopup{ width:100% !important; max-width:700px; top:24% !important; left:30% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } } /* iPads*/ @media only screen and (min-width : 768px) and (max-width : 1024px){ #zcOptinSuccessPopup{ width:100% !important; max-width:600px; top:14% !important; left:18.7% !important; } #THANKS_PAGE_BODY_PARENT{ width:100% !important; } #THANKS_PAGE_CONTAINER{ padding:0px !important; } #THANKSPAGE{ padding:10px !important; } #THANKS_PAGE_BODY{ padding:20px !important; } } /* #customForm { width:100%; } */ #customForm > div { margin: 0 auto } </style>
   <!--Zoho Campaigns Web-Optin Form's Header Code Ends Here-->
+  <link rel="stylesheet" href="candy-header.css">
 </head>
 <body class="bg-white text-gray-800 flex flex-col min-h-screen">
-  <header class="py-4 px-6 md:px-12 lg:px-24 shadow-sm">
-    <div class="container mx-auto flex justify-between items-center">
-      <div class="flex items-center space-x-2">
-        <span class="text-xl text-pink-500" aria-hidden="true">&#128062;</span>
-        <a href="index.html" class="text-lg font-semibold text-gray-900">Candy's Cavalier King Charles Store</a>
-      </div>
-      <nav class="hidden md:flex items-center space-x-6" aria-label="Primary">
-        <a href="index.html" class="text-gray-600 hover:text-gray-900">Home</a>
-        <a href="shop.html" class="text-gray-600 hover:text-gray-900">Shop</a>
-        <a href="affiliate.html" class="text-gray-600 hover:text-gray-900">Affiliate</a>
-        <a href="journal.html" aria-current="page" class="text-gray-900 font-semibold hover:text-gray-900">Journal</a>
-        <a href="contact.html" class="text-gray-600 hover:text-gray-900">Contact</a>
+  <header class="candy-page-header" role="banner">
+    <div class="candy-header-inner">
+      <a class="candy-wordmark" href="index.html">
+        <img src="hero.jpg" width="48" height="48" alt="">
+        <span>Candy's Cavaliers<small>Small paws. Big adventures.</small></span>
+      </a>
+      <nav class="candy-header-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="affiliate.html">Candy's Favorites</a>
+        <a href="journal.html" aria-current="page">Journal</a>
+        <a href="contact.html">Contact</a>
       </nav>
-      <button id="menu-toggle" class="md:hidden text-gray-600" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">Menu</button>
+      <button id="menu-toggle" class="candy-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">Menu</button>
     </div>
-    <nav id="mobile-menu" class="md:hidden hidden mt-4" aria-label="Mobile primary">
-      <a href="index.html" class="block py-2">Home</a>
-      <a href="shop.html" class="block py-2">Shop</a>
-      <a href="affiliate.html" class="block py-2">Affiliate</a>
-      <a href="journal.html" aria-current="page" class="block py-2 font-semibold">Journal</a>
-      <a href="contact.html" class="block py-2">Contact</a>
+    <nav id="mobile-menu" class="candy-mobile-nav hidden" aria-label="Mobile primary">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="affiliate.html">Candy's Favorites</a>
+        <a href="journal.html" aria-current="page">Journal</a>
+        <a href="contact.html">Contact</a>
     </nav>
   </header>
 
