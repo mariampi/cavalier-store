@@ -1,0 +1,8 @@
+/* Consistent journal image frames, with every photo fully visible and uncropped. */
+.journal-card-photo,.journal-story-photo{box-sizing:border-box;display:block;width:100%;min-width:0;background:#f3f4f6;overflow:hidden}
+.journal-card-photo{height:clamp(252px,34vw,312px);padding:12px}
+.journal-story-photo{height:clamp(300px,90vw,480px);padding:clamp(12px,2.5vw,24px)}
+.journal-card-photo>a[data-photo-zoom]{position:relative;display:block;width:100%;height:100%;min-width:0}
+.journal-photo-image{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center}
+.journal-photo-image{border-radius:4px}
+.journal-story-photo .journal-photo-image{border-radius:6px}
