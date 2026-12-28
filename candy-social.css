@@ -1,0 +1,8 @@
+/* Social links use recognizable platform icons and visible text for accessibility. */
+.candy-social-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.candy-social-link{display:inline-flex;align-items:center;justify-content:flex-start;gap:7px;min-height:44px;padding:8px 10px;border:1px solid #ded8cc;border-radius:10px;background:#fffdf8;color:#27392b;font-size:.875rem;font-weight:650;line-height:1.2;text-decoration:none;white-space:nowrap}
+.candy-social-link:hover{background:#f1f4e9;border-color:#a8b5a0;text-decoration:underline}
+.candy-social-link:focus-visible{outline:2px solid #765333;outline-offset:3px}
+.candy-social-link svg{display:block;flex:none;width:22px;height:22px}
+.candy-social-instagram svg{color:#c13584}
+.candy-social-youtube svg{color:#ff0033}
