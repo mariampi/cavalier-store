@@ -8,7 +8,7 @@
 .candy-social-youtube svg{color:#ff0033}
 /* Compact Zoho signup: preserve its official form and confirmation flow. */
 .candy-newsletter{width:100%;max-width:300px;min-width:0}
-.candy-newsletter iframe{max-width:300px!important;height:320px!important}
+.candy-newsletter iframe{max-width:300px!important;height:340px!important}
 footer>.container.grid:has(.candy-newsletter)>div{min-width:0}
 @media (min-width:768px) and (max-width:1099px){
   footer>.container.grid:has(.candy-newsletter){grid-template-columns:repeat(2,minmax(0,1fr))}
