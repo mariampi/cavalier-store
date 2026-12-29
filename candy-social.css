@@ -6,3 +6,16 @@
 .candy-social-link svg{display:block;flex:none;width:22px;height:22px}
 .candy-social-instagram svg{color:#c13584}
 .candy-social-youtube svg{color:#ff0033}
+/* Compact Zoho signup: preserve its official form and confirmation flow. */
+.candy-newsletter{width:100%;max-width:300px;min-width:0}
+.candy-newsletter iframe{max-width:300px!important;height:320px!important}
+footer>.container.grid:has(.candy-newsletter)>div{min-width:0}
+@media (min-width:768px) and (max-width:1099px){
+  footer>.container.grid:has(.candy-newsletter){grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer>.container.grid:has(.candy-newsletter)>div:first-child{grid-column:1/-1}
+  footer>.container.grid:has(.candy-newsletter)>div:last-child{grid-column:1/-1}
+}
+@media (min-width:1100px){
+  footer>.container.grid:has(.candy-newsletter){grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(280px,1.35fr)}
+  footer>.container.grid:has(.candy-newsletter)>div:first-child{grid-column:auto}
+}
