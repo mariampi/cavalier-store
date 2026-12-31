@@ -17,6 +17,7 @@ export function validate(v,preview){
 const reply=(status)=>new Response(null,{status,headers:{'Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
 export default {async fetch(request,env){
  const url=new URL(request.url);
+ if(url.pathname==='/'){url.pathname='/index.html';return env.ASSETS.fetch(new Request(url,request));}
  if(url.pathname!=='/_analytics/event')return env.ASSETS.fetch(request);
  if(request.method!=='POST')return reply(405);
  if(request.headers.get('Origin')!==url.origin||request.headers.get('Sec-Fetch-Site')==='cross-site')return reply(403);
